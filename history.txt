@@ -1,0 +1,384 @@
+
+File processed successfully ✅
+
+Language:
+Python
+
+Code Preview:
+
+print("Hello")
+
+
+----------------------------
+
+
+Language:
+
+Python
+
+Error:
+
+expected an indented block after 'while' statement on line 1 (<string>, line 2)
+
+Logic Analysis:
+
+
+⚠ Infinite loop possible
+
+
+
+
+-----------
+
+
+Language:
+
+Python
+
+Learning Recommendation:
+
+
+Recommended Topics:
+
+• Loops
+• Functions
+• Exception Handling
+• Lists
+
+
+Logic Analysis:
+
+
+
+
+----------
+
+
+Language:
+Python
+
+No syntax errors found ✅
+
+Logic Analysis:
+
+
+⚠ Division by zero detected
+
+
+Learning Recommendation:
+
+
+Recommended Topics:
+
+• Loops
+• Functions
+• Exception Handling
+• Lists
+
+
+
+-----------------
+
+
+Language:
+Python
+
+No syntax errors found ✅
+
+Logic Analysis:
+
+
+
+Learning Recommendation:
+
+
+Recommended Topics:
+
+• Loops
+• Functions
+• Exception Handling
+• Lists
+
+
+
+-----------------
+
+
+Language:
+Python
+
+No syntax errors found ✅
+
+Logic Analysis:
+
+
+
+Learning Recommendation:
+
+
+Recommended Topics:
+
+• Loops
+• Functions
+• Exception Handling
+• Lists
+
+
+
+-----------------
+
+
+Language:
+Python
+
+No syntax errors found ✅
+
+Logic Analysis:
+
+
+
+Learning Recommendation:
+
+
+Recommended Topics:
+
+• Loops
+• Functions
+• Exception Handling
+• Lists
+
+
+
+-----------------
+
+
+Java Warning:
+
+main() method missing
+
+Learning Recommendation:
+
+
+Recommended Topics:
+
+• OOP
+• Classes
+• Inheritance
+
+
+
+-----------------
+
+
+Python Error ❌
+
+expected ':' (<string>, line 2)
+
+AI Explanation:
+
+
+You forgot ':'
+
+Python requires ':' after:
+
+if
+for
+while
+def
+
+
+Logic Analysis:
+
+
+⚠ Variable x may be undefined
+
+
+Learning:
+
+
+Recommended Topics:
+
+• Loops
+• Functions
+• Exception Handling
+• Lists
+
+
+
+-----------------
+
+
+Language:
+Python
+
+No syntax errors found ✅
+
+Logic Analysis:
+
+
+⚠ Division by zero detected
+
+Fix:
+Change denominator
+
+
+Learning:
+
+
+Recommended Topics:
+
+• Loops
+• Functions
+• Exception Handling
+• Lists
+
+
+
+----------------
+
+
+Language:
+Python
+
+No syntax errors found ✅
+
+Logic Analysis:
+
+
+⚠ Division by zero detected
+
+Fix:
+Change denominator
+
+
+Learning:
+
+• Arithmetic Operations
+
+
+
+-----------------
+
+
+Unknown language
+
+
+-----------------
+
+
+Unknown language
+
+
+-----------------
+
+
+Language:
+Python
+
+No syntax errors found ✅
+
+Logic Analysis:
+
+
+⚠ Division by zero detected
+
+Fix:
+Change denominator
+
+
+Learning:
+
+• Arithmetic Operations
+
+
+
+-----------------
+
+
+Language:
+Python
+
+No syntax errors found ✅
+
+Logic Analysis:
+
+
+✅ No runtime issues found
+
+
+Learning:
+
+• Python Basics
+
+
+-----------------
+
+
+Language:
+Python
+
+No syntax errors found ✅
+
+Logic Analysis:
+
+
+✅ No runtime issues found
+
+
+Learning:
+
+• Python Basics
+
+
+-----------------
+
+
+Language:
+
+Python
+
+No syntax errors found ✅
+
+Runtime Output:
+
+hello
+
+
+Logic Analysis:
+
+
+✅ No runtime issues found
+
+
+Learning:
+
+• Python Basics
+
+
+----------------
+
+
+Language:
+
+Python
+
+No syntax errors found ✅
+
+Runtime Output:
+
+Hello
+
+
+Logic Analysis:
+
+
+✅ No runtime issues found
+
+
+Learning:
+
+• Python Basics
+
+
+------------------
+

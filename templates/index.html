@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>
+
+        🤖 AI Doubt Solver
+
+    </title>
+
+    <link rel="stylesheet" href="{{ url_for(
+'static',
+filename='style.css'
+) }}">
+
+    <script src="{{ url_for(
+'static',
+filename='script.js'
+) }}">
+
+</script>
+
+</head>
+
+
+<body>
+
+    <div class="container">
+
+        <h1>
+
+            🤖 AI Doubt Solver
+
+        </h1>
+
+        <p>
+
+            Detect syntax errors instantly
+
+        </p>
+
+
+        <form action="/analyze" method="POST" enctype="multipart/form-data">
+
+            <textarea name="code" placeholder="Enter your code here...">
+
+</textarea>
+
+            <br><br>
+
+
+            <button type="submit">
+
+                Analyze
+
+            </button>
+
+
+            <br><br>
+
+
+            <div class="upload-box" onclick="document.getElementById(
+'file'
+).click()">
+
+                📂 Drag file here
+
+                <br>
+
+                Click to upload
+
+
+                <input type="file" id="file" name="file" hidden>
+
+            </div>
+
+        </form>
+
+
+        <button onclick="darkMode()">
+
+            🌙 Dark Mode
+
+        </button>
+        <a href="/download">
+
+            <button type="button">
+
+                📄 Download Report
+
+            </button>
+
+        </a>
+        <a href="/history">
+
+            <button type="button">
+
+                📜 View History
+
+            </button>
+   </a>
+   <a href="/dashboard">
+<button type="button">
+📊 Dashboard
+</button>
+</a>
+        <h2>
+
+            Output:
+
+        </h2>
+
+
+        <div class="output-box">
+
+<pre>
+
+{{ result }}
+
+</pre>
+
+</div>
+
+
+    </div>
+
+</body>
+
+</html>
